@@ -18,11 +18,11 @@ On the first run Kotilo New Tab guesses a few settings from your browser languag
 
 The background starts with the **Wikimedia Commons picture of the day**. Weather asks for your location once; if you say no, press 📍 on the Weather card and type a city.
 
-You can change all of this later under **⚙ Settings → Region and units**.
+You can change all of this later under **⚙ Settings → Region** (the ⚙ button is at the top right of the page).
 
 ## Language
 
-The page is in English or Turkish and follows your browser language by default. To switch, open **⚙ Settings → Region and units → Language**.
+The page is in English or Turkish and follows your browser language by default. To switch, open **⚙ Settings → Region → Language**.
 
 ![The start page in Turkish](images/home-tr.jpg)
 
@@ -31,5 +31,5 @@ The page is in English or Turkish and follows your browser language by default. 
 1. Click a folder in the sidebar to open it; press **Backspace** or **Esc** to go back. See [Bookmarks sidebar](Bookmarks-sidebar).
 2. Press **/** and type to search tabs, bookmarks and the web. See [Search](Search).
 3. Write your main focus for today under the search box, and add tasks to the To-do card. See [Focus, to-dos, notes and Pomodoro](Focus-to-dos-notes-and-Pomodoro).
-4. Press **Alt+Z** for [zen mode](Backgrounds-and-zen-mode) when you want only the clock and the photo.
-5. Open **⚙ Settings** at the bottom of the sidebar to hide what you don't use. See [Settings and backup](Settings-and-backup).
+4. Type **>** in the search box for quick commands, for example `>todo buy milk`. See [Search and commands](Search#commands).
+5. Open **⚙ Settings** at the top right to choose your cards and hide what you don't use; press **Save** to keep the changes. See [Settings and backup](Settings-and-backup) and [Layouts](Layouts).

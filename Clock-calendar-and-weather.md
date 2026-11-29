@@ -12,7 +12,7 @@ Click the **date** to open a monthly calendar.
 ![The monthly calendar](images/calendar.jpg)
 
 - The **Wk** column shows ISO week numbers.
-- Today is highlighted. Public holidays for your country are marked on the grid and listed by name under it. The holiday country is set under **⚙ Settings → Region and units → Holidays** (data from Nager.Date).
+- Today is highlighted. Public holidays for your country are marked on the grid and listed by name under it. The holiday country is set under **⚙ Settings → Region → Holidays** (data from Nager.Date).
 - **‹** and **›** move between months; **Today** jumps back.
 - Click outside the calendar or press **Esc** to close it.
 
@@ -26,6 +26,6 @@ The Weather card shows the current temperature, the day's low and high, a short 
 
 - Switch between **Hourly** and **5 days** with the tabs on the card.
 - The place name at the top right (📍) changes the location: type a city, or press **Auto** to use the browser's location.
-- Units (°C or °F, km/h, mph or m/s) are under **⚙ Settings → Region and units**.
+- Units (°C or °F, km/h, mph or m/s) are under **⚙ Settings → Region**.
 
 Forecasts come from Open-Meteo, a free weather service that needs no key.

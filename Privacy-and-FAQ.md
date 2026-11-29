@@ -3,7 +3,7 @@
 
 - No account, no analytics, no ads.
 - Your bookmarks, to-dos, notes and settings stay in your browser (and in your browser's own sync, if you use it).
-- The page contacts only the public services it needs: Open-Meteo for weather, Nager.Date for holidays, currency-api for rates, BrainyQuote's daily feed for the quote, Wikimedia Commons for the picture of the day, and the news feeds and Finnhub or TEFAS only if you add them.
+- The page contacts only the public services it needs: Open-Meteo for weather, Nager.Date for holidays, currency-api for rates, BrainyQuote's daily feed for the quote, Wikimedia Commons for the picture of the day, and only if you turn them on yourself: the news feeds you add, Finnhub, TEFAS, a calendar (ICS) address and GitHub.
 
 Full policy: [PRIVACY.md](https://github.com/kotilo-dev/kotilo-newtab/blob/main/PRIVACY.md) · https://kotilo.dev/newtab/privacy/
 
@@ -15,11 +15,12 @@ Full policy: [PRIVACY.md](https://github.com/kotilo-dev/kotilo-newtab/blob/main/
 | Tabs, Sessions | Searching open tabs, recently closed tabs, saving sessions |
 | Top sites | The top sites list |
 | Favicon (Chrome only) | Site icons next to bookmarks, from the browser's own icon cache |
-| Search | Web search with your browser's default search engine |
+| Search | Web search with your browser's default search engine (unless you choose another engine) |
+| Context menus | **Add to reading list** in the right-click menu of pages and links |
 | Geolocation | Weather for where you are (you can type a city instead) |
-| Storage, unlimited storage | Settings, to-dos, notes and your wallpapers |
+| Storage, unlimited storage | Settings, layouts, to-dos, notes, the reading list and your wallpapers |
 | Notifications, alarms | The Pomodoro timer's end-of-session notice |
-| Access to a single site | Asked only when you add a news feed, a Finnhub key or TEFAS |
+| Access to a single site | Asked only when you add a news feed, a Finnhub key, TEFAS, a calendar address or connect GitHub |
 
 ## FAQ
 

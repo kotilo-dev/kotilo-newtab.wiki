@@ -25,12 +25,18 @@ A free-text notepad. It saves automatically as you type. Notes are kept on this 
 
 ## Pomodoro
 
-The Pomodoro card is a focus timer: 25 minutes of focus, then a 5-minute short break; after every fourth focus session the break is 15 minutes.
+The Pomodoro card is a focus timer with two tabs, **Timer** and **Stats**: 25 minutes of focus, then a 5-minute short break; after every fourth focus session the break is 15 minutes.
 
 ![The Pomodoro timer running](images/pomodoro.jpg)
 
 - **Start**, **Pause** and **Resume** control the timer. **↺** resets it and **⏭** skips to the next session.
 - **Focus**, **Short** and **Long** switch the mode by hand.
-- The four dots at the top right show how many focus sessions you finished in this round.
+- The four dots under the time show how many focus sessions you finished in this round.
 - While the timer runs, the tab title shows the time left (for example *24:59 · Focus*).
 - When a session ends, the browser shows a notification, even if the new tab page is closed.
+
+### Stats
+
+The **Stats** tab at the top of the card shows what you finished: focus minutes and sessions today, a bar for each of the last 7 days, the week's total and your streak (🔥, days in a row with at least one finished focus session). Only focus sessions that ran to the end count; skipped ones do not. The card remembers which tab you last used.
+
+![Pomodoro stats](images/pomodoro-stats.jpg)
