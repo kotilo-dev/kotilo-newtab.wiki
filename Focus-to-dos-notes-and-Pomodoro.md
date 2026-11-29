@@ -1,4 +1,3 @@
-# Focus, to-dos, notes and Pomodoro
 
 ## Today's focus
 

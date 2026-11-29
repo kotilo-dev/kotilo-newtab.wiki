@@ -1,4 +1,3 @@
-# News feeds
 
 The fourth tab in the sidebar (the feed icon) shows headlines from any **RSS or Atom feed** you add. Your list of sources syncs with your browser account; the headlines are cached on your device for 15 minutes.
 

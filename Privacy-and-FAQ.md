@@ -1,4 +1,3 @@
-# Privacy and FAQ
 
 ## Privacy in short
 

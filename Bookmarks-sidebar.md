@@ -1,4 +1,3 @@
-# Bookmarks sidebar
 
 The sidebar shows your browser's **bookmarks bar**. Changes you make here (add, rename, move, delete) go straight into your browser's real bookmarks, so they also appear in the browser's bookmark manager and sync like any other bookmark.
 

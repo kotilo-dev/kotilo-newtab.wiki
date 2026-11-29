@@ -1,4 +1,3 @@
-# Clock, calendar and weather
 
 ## Clock and world clocks
 

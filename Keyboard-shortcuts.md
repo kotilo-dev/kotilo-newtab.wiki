@@ -1,4 +1,3 @@
-# Keyboard shortcuts
 
 | Key | Where | What it does |
 |---|---|---|

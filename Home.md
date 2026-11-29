@@ -1,4 +1,3 @@
-# Kotilo New Tab
 
 Kotilo New Tab replaces the browser's new tab page with a calm start page: your bookmarks bar in a sidebar, one search box for tabs, bookmarks and the web, and small cards for weather, to-dos, notes, exchange rates and a Pomodoro timer. It works in Chrome, Edge, Brave, Opera and Firefox, in English and Turkish. There is no account, no tracking and no ads.
 

@@ -1,4 +1,3 @@
-# Search
 
 The search box in the middle of the page looks in three places at once:
 

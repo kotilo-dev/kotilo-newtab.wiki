@@ -1,4 +1,3 @@
-# Markets
 
 The Markets card shows prices in your **base currency** (set under **⚙ Settings → Region and units → Currency**). It has up to five tabs.
 

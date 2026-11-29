@@ -1,4 +1,3 @@
-# Backgrounds and zen mode
 
 ## Choosing a background
 

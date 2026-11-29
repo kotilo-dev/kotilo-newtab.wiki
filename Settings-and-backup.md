@@ -1,4 +1,3 @@
-# Settings and backup
 
 Open **⚙ Settings** at the bottom of the sidebar. The panel opens on the right; close it with **✕** or **Esc**.
 

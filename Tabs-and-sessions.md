@@ -1,4 +1,3 @@
-# Tabs and sessions
 
 The second tab in the sidebar (the clock icon) has two lists: **Saved sessions** and **Recently closed**. The third tab (the star) shows your **top sites**.
 
